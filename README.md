@@ -20,14 +20,17 @@ The SQL fact view reconciles to **96,478 delivered orders** and
 
 ---
 
-Overview Customers Delivery
+### Overview
 
----
+![Overview dashboard](screenshots/overview.png)
 
-![Overview                             ![Customers                             ![Delivery
-  dashboard](screenshots/overview.png)   dashboard](screenshots/customers.png)   dashboard](screenshots/delivery.png)
+### Customers
 
----
+![Customers dashboard](screenshots/customers.png)
+
+### Delivery
+
+![Delivery dashboard](screenshots/delivery.png)
 
 - **Power BI file:** `powerbi/olist_dashboard.pbix`
 - **Dashboard PDF:** `powerbi/olist_dashboard.pdf`
